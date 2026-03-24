@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Prom</title>
+<style>
+    body {
+        margin: 0;
+        background: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+        font-family: Arial, sans-serif;
+    }
+
+    h1 {
+        color: white;
+        font-size: 50px;
+        text-transform: uppercase;
+        animation: glitch 1s infinite;
+    }
+
+    @keyframes glitch {
+        0% { transform: translate(0); }
+        20% { transform: translate(-2px, 2px); color: red; }
+        40% { transform: translate(-2px, -2px); color: cyan; }
+        60% { transform: translate(2px, 2px); color: lime; }
+        80% { transform: translate(2px, -2px); color: yellow; }
+        100% { transform: translate(0); color: white; }
+    }
+</style>
+</head>
+<body>
+
+<h1>OBE KONTOL</h1>
+
+</body>
+</html>
